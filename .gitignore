@@ -1,0 +1,6 @@
+agent_mvp/.env
+agent_mvp/sessions/
+agent_mvp/logs/
+agent_mvp/.pytest_cache/
+agent_mvp/**/__pycache__/
+agent_mvp/*.pyc
