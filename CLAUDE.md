@@ -1,6 +1,6 @@
 # Claude Code VibeCoding 施工指令
 
-> 项目：从零实现最小可用 Agent MVP（小厂笔试题）
+> 项目：从零实现最小可用 Agent MVP
 > 目标：按此文档，逐步骤用 Python 写出完整可运行的项目代码
 
 ---
